@@ -1,0 +1,6 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/venv/Scripts/python.exe",
+    "jupyter.kernels.excludePythonEnvironments": [
+        "C:\\Users\\Nidhi\\AppData\\Local\\Programs\\Python\\Python311\\python.exe"
+    ]
+}

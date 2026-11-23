@@ -3,9 +3,6 @@ venv/
 __pycache__/
 .ipynb_checkpoints/
 
-# Old files
-_backup_original/
-
 # Models, training results, datasets (auto-downloaded or created when code runs)
 models/
 runs/
